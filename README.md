@@ -24,7 +24,7 @@
 
 ### 🧐 More About Me:
 
-- 🔭 I’m currently working on **Airline mngmt System** & **ALX SE & Holberton School Projects**
+- 🔭 I’m currently working on **blockchain projects** & **AI automation for businesses**
 - 🤝 I’m looking to collaborate with like minded software Engineers on various projects in interest on Artificial Intelligence(AI)
 - 🌱 I’m currently learning Typescript; 
 - 👨🏻‍💻 Most of my projects are available on [Github](https://github.com/tenmark86)
